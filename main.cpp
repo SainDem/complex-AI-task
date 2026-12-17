@@ -165,9 +165,9 @@ void absMatrix(int** a, int rows, int cols) {
 }
 
 int main() {
-    int rows = 0, cols = 0;
+    int rows = 6, cols = 4;
 
-    std::cout << "Введите rows и cols: ";
+    std::cout << "Введите 0rows и cols:(для базового прогона введите 6 4";
     std::cin >> rows >> cols;
 
     int** matrix = createMatrix(rows, cols);
