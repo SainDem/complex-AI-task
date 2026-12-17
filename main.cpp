@@ -165,7 +165,7 @@ void absMatrix(int** a, int rows, int cols) {
 }
 
 int main() {
-    setlocale(LC_ALL, "Russia");
+    setlocale(LC_ALL, "Russian");
     int rows = 6, cols = 4;
 
     std::cout << "Введите 0rows и cols:(для базового прогона введите 6 4) ";
